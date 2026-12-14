@@ -18,4 +18,12 @@
 
 ![meals](meals.jpeg)
 
+本務はこれです。ICICNIS2026。
+
+![icicnis](icicnis2026.jpeg)
+
+カンファレンスは1日で終わってしまったので、あとはドーサを食ってました...
+
+![dosa](dosa.jpeg)
+
 食い物のレビューのようですが以上です ^^;
